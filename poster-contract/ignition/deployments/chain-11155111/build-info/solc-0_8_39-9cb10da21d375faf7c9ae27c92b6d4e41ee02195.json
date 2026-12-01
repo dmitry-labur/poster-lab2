@@ -1,0 +1,49 @@
+{
+  "_format": "hh3-sol-build-info-1",
+  "id": "solc-0_8_39-9cb10da21d375faf7c9ae27c92b6d4e41ee02195",
+  "solcVersion": "0.8.39",
+  "solcLongVersion": "0.8.39+commit.ce47f2c8",
+  "compilerType": "solc",
+  "toolVersions": {
+    "hardhat": "3.23.0"
+  },
+  "userSourceNameMap": {
+    "contracts/Poster.sol": "project/contracts/Poster.sol"
+  },
+  "input": {
+    "language": "Solidity",
+    "settings": {
+      "evmVersion": "osaka",
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "outputSelection": {
+        "*": {
+          "": [
+            "ast"
+          ],
+          "*": [
+            "abi",
+            "evm.bytecode.linkReferences",
+            "evm.bytecode.object",
+            "evm.bytecode.opcodes",
+            "evm.bytecode.sourceMap",
+            "evm.deployedBytecode.immutableReferences",
+            "evm.deployedBytecode.linkReferences",
+            "evm.deployedBytecode.object",
+            "evm.deployedBytecode.opcodes",
+            "evm.deployedBytecode.sourceMap",
+            "evm.methodIdentifiers"
+          ]
+        }
+      },
+      "remappings": []
+    },
+    "sources": {
+      "project/contracts/Poster.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity >=0.4.21 <0.9.0;\r\n\r\ncontract Poster {\r\n    event NewPost(address indexed user, string content, string tag);\r\n\r\n    function post(string memory content, string memory tag) public {\r\n        emit NewPost(msg.sender, content, tag);\r\n    }\r\n}"
+      }
+    }
+  }
+}
